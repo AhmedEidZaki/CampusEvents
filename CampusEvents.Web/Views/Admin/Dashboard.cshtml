@@ -1,0 +1,83 @@
+@model DashboardStats
+@{
+    ViewData["Title"] = "Dashboard";
+}
+
+<div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-4">
+    <div>
+        <h1 class="h3 fw-bold mb-1">Dashboard</h1>
+        <p class="text-muted small mb-0">Platform overview, event moderation counts, and active registrations</p>
+    </div>
+    <a class="btn btn-primary btn-sm px-3 fw-semibold shadow-sm" asp-action="Events">
+        <i class="bi bi-collection me-1"></i>Manage all events
+    </a>
+</div>
+
+<div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4">
+    <div class="col">
+        <div class="kpi-card kpi-blue p-4 h-100">
+            <div class="d-flex justify-content-between align-items-start mb-3">
+                <div>
+                    <span class="small fw-bold text-primary d-block">Users</span>
+                    <span class="small text-muted">Registered accounts</span>
+                </div>
+                <span class="kpi-icon-box badge-soft-info"><i class="bi bi-people-fill"></i></span>
+            </div>
+            <div class="display-6 fw-bold mb-0">@Model.TotalUsers</div>
+        </div>
+    </div>
+
+    <div class="col">
+        <div class="kpi-card kpi-green p-4 h-100">
+            <div class="d-flex justify-content-between align-items-start mb-3">
+                <div>
+                    <span class="small fw-bold text-success d-block">Published events</span>
+                    <span class="small text-muted">Live on platform</span>
+                </div>
+                <span class="kpi-icon-box badge-soft-success"><i class="bi bi-calendar-check-fill"></i></span>
+            </div>
+            <div class="display-6 fw-bold mb-1">@Model.PublishedEvents</div>
+            <div class="small text-muted">of @Model.TotalEvents total</div>
+        </div>
+    </div>
+
+    <div class="col">
+        <div class="kpi-card kpi-indigo p-4 h-100">
+            <div class="d-flex justify-content-between align-items-start mb-3">
+                <div>
+                    <span class="small fw-bold text-primary d-block">Active registrations</span>
+                    <span class="small text-muted">Confirmed bookings</span>
+                </div>
+                <span class="kpi-icon-box badge-soft-info"><i class="bi bi-ticket-perforated-fill"></i></span>
+            </div>
+            <div class="display-6 fw-bold mb-0">@Model.ActiveRegistrations</div>
+        </div>
+    </div>
+
+    <div class="col">
+        <div class="kpi-card kpi-amber p-4 h-100">
+            <div class="d-flex justify-content-between align-items-start mb-3">
+                <div>
+                    <span class="small fw-bold text-warning d-block">Upcoming events</span>
+                    <span class="small text-muted">Scheduled ahead</span>
+                </div>
+                <span class="kpi-icon-box badge-soft-warning"><i class="bi bi-calendar-event-fill"></i></span>
+            </div>
+            <div class="display-6 fw-bold mb-0">@Model.UpcomingEvents</div>
+        </div>
+    </div>
+</div>
+
+<div class="surface-card p-4 mt-4 d-flex flex-wrap justify-content-between align-items-center gap-3">
+    <div class="d-flex flex-wrap align-items-center gap-3">
+        <a class="btn btn-warning fw-semibold px-3 shadow-sm" asp-action="Events" asp-route-status="@EventStatus.Pending">
+            <i class="bi bi-hourglass-split me-1"></i>Pending approval (@Model.PendingEvents)
+        </a>
+        <span class="badge rounded-pill badge-soft-danger fw-semibold px-3 py-2">
+            <i class="bi bi-x-circle me-1"></i>Cancelled events: @Model.CancelledEvents
+        </span>
+    </div>
+    <a class="btn btn-outline-secondary btn-sm px-3 fw-medium" asp-action="Users">
+        <i class="bi bi-person-gear me-1"></i>Manage users
+    </a>
+</div>

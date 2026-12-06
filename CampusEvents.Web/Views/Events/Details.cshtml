@@ -1,0 +1,145 @@
+@model EventDetailsViewModel
+@{
+    var e = Model.Event;
+    ViewData["Title"] = e.Title;
+    var taken = Math.Max(0, e.Capacity - e.RemainingSeats);
+    var pct = e.Capacity > 0 ? Math.Min(100, (int)Math.Round((double)taken / e.Capacity * 100)) : 100;
+}
+
+<div class="mb-3">
+    <a class="btn btn-link text-decoration-none ps-0 fw-medium" asp-action="Index">
+        <i class="bi bi-arrow-left me-1"></i>Back to events
+    </a>
+</div>
+
+<div class="row g-4">
+    <div class="col-lg-8">
+        <div class="surface-card p-4 p-md-5 h-100">
+            <div class="d-flex flex-wrap align-items-center gap-2 mb-3">
+                <span class="badge rounded-pill badge-soft-info fw-semibold px-3 py-1">
+                    <i class="bi bi-tag me-1"></i>@e.CategoryName
+                </span>
+                <partial name="_StatusBadge" model="e.Status" />
+            </div>
+
+            <h1 class="h2 fw-bold mb-2">@e.Title</h1>
+            <p class="text-muted small mb-4">
+                <i class="bi bi-person-badge me-1"></i>Organised by <span class="fw-semibold text-dark">@e.OrganizerName</span>
+            </p>
+
+            <hr class="my-4" />
+
+            <h2 class="h6 text-uppercase text-muted fw-bold mb-3">About this event</h2>
+            <p class="mb-0 lh-lg" style="white-space: pre-line">@e.Description</p>
+        </div>
+    </div>
+
+    <div class="col-lg-4">
+        <div class="surface-card p-4">
+            <h2 class="h6 text-uppercase text-muted fw-bold mb-3">Event Details</h2>
+
+            <div class="d-flex flex-column gap-3 mb-4">
+                <div class="d-flex align-items-start gap-3">
+                    <div class="badge-soft-info rounded-3 p-2"><i class="bi bi-geo-alt-fill fs-5"></i></div>
+                    <div>
+                        <div class="small text-muted">Venue</div>
+                        <div class="fw-semibold">@e.Venue</div>
+                    </div>
+                </div>
+
+                <div class="d-flex align-items-start gap-3">
+                    <div class="badge-soft-info rounded-3 p-2"><i class="bi bi-calendar-event-fill fs-5"></i></div>
+                    <div>
+                        <div class="small text-muted">Starts</div>
+                        <div class="fw-semibold">@e.StartDate.ToString("ddd, dd MMM yyyy · HH:mm")</div>
+                    </div>
+                </div>
+
+                <div class="d-flex align-items-start gap-3">
+                    <div class="badge-soft-info rounded-3 p-2"><i class="bi bi-clock-fill fs-5"></i></div>
+                    <div>
+                        <div class="small text-muted">Ends</div>
+                        <div class="fw-semibold">@e.EndDate.ToString("ddd, dd MMM yyyy · HH:mm")</div>
+                    </div>
+                </div>
+
+                <div class="d-flex align-items-start gap-3">
+                    <div class="badge-soft-info rounded-3 p-2"><i class="bi bi-people-fill fs-5"></i></div>
+                    <div class="flex-grow-1">
+                        <div class="small text-muted">Seats</div>
+                        <div class="fw-semibold mb-1">@e.RemainingSeats remaining of @e.Capacity capacity</div>
+                        <div class="progress seat-progress">
+                            <div class="progress-bar @(e.RemainingSeats <= 0 ? "bg-danger" : "bg-success")" style="width: @pct%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <hr class="my-3" />
+
+            @if (e.Status == EventStatus.Cancelled)
+            {
+                <div class="alert alert-danger d-flex align-items-center gap-2 mb-0">
+                    <i class="bi bi-x-octagon-fill"></i>
+                    <span>This event has been cancelled.</span>
+                </div>
+            }
+            else if (e.Status != EventStatus.Published)
+            {
+                <div class="alert alert-warning d-flex align-items-center gap-2 mb-0">
+                    <i class="bi bi-eye-slash-fill"></i>
+                    <span>Not published yet (visible to you only).</span>
+                </div>
+            }
+            else if (e.IsEnded)
+            {
+                <div class="alert alert-secondary d-flex align-items-center gap-2 mb-0">
+                    <i class="bi bi-calendar-check"></i>
+                    <span>This event has ended.</span>
+                </div>
+            }
+            else if (Model.IsRegistered)
+            {
+                <div class="alert alert-success d-flex align-items-center gap-2 mb-3">
+                    <i class="bi bi-check-circle-fill"></i>
+                    <span>You are registered for this event.</span>
+                </div>
+                <form asp-controller="Registrations" asp-action="Cancel" method="post" onsubmit="return confirm('Cancel your registration?');">
+                    <input type="hidden" name="eventId" value="@e.Id" />
+                    <button class="btn btn-outline-danger w-100 fw-medium" type="submit">
+                        <i class="bi bi-x-circle me-1"></i>Cancel registration
+                    </button>
+                </form>
+            }
+            else if (Model.CanRegister)
+            {
+                <form asp-controller="Registrations" asp-action="Register" method="post">
+                    <input type="hidden" name="eventId" value="@e.Id" />
+                    <button class="btn btn-primary w-100 py-2 fw-semibold" type="submit">
+                        <i class="bi bi-check2-square me-1"></i>Register for Event
+                    </button>
+                </form>
+            }
+            else if (e.RemainingSeats <= 0)
+            {
+                <div class="alert alert-danger d-flex align-items-center gap-2 mb-0">
+                    <i class="bi bi-slash-circle-fill"></i>
+                    <span>This event is full.</span>
+                </div>
+            }
+            else if (User.Identity?.IsAuthenticated != true)
+            {
+                <a class="btn btn-primary w-100 py-2 fw-semibold" asp-controller="Account" asp-action="Login" asp-route-returnUrl="@Context.Request.Path">
+                    <i class="bi bi-box-arrow-in-right me-1"></i>Login to register
+                </a>
+            }
+            else
+            {
+                <div class="alert alert-info d-flex align-items-center gap-2 mb-0">
+                    <i class="bi bi-info-circle-fill"></i>
+                    <span>Only student accounts can register for events.</span>
+                </div>
+            }
+        </div>
+    </div>
+</div>

@@ -1,0 +1,151 @@
+@model EventSearchViewModel
+@{
+    ViewData["Title"] = "Events";
+    var f = Model.Filter;
+}
+
+<div class="event-hero p-4 p-md-5 mb-4 shadow-sm">
+    <div class="row align-items-center">
+        <div class="col-lg-8">
+            <span class="badge bg-white bg-opacity-25 text-white fw-medium mb-2 px-3 py-1 rounded-pill">
+                <i class="bi bi-stars me-1"></i>Campus Activities Hub
+            </span>
+            <h1 class="h2 fw-bold mb-2">Discover Upcoming Campus Events</h1>
+            <p class="mb-0 text-white-50">Browse workshops, seminars, and student competitions, check seat availability, and register in one place.</p>
+        </div>
+    </div>
+</div>
+
+<div class="surface-card p-3 p-md-4 mb-4">
+    <form method="get" class="row g-3 align-items-end" role="search">
+        <div class="col-12 col-lg-4">
+            <label class="form-label small fw-semibold text-muted" for="Search">Search</label>
+            <div class="input-group">
+                <span class="input-group-text bg-white border-end-0 text-muted"><i class="bi bi-search"></i></span>
+                <input id="Search" name="Search" value="@f.Search" class="form-control border-start-0 ps-0" placeholder="Title, venue, or description..." />
+            </div>
+        </div>
+        <div class="col-6 col-md-4 col-lg-2">
+            <label class="form-label small fw-semibold text-muted" for="CategoryId">Category</label>
+            <select id="CategoryId" name="CategoryId" class="form-select">
+                <option value="">All categories</option>
+                @foreach (var c in Model.Categories)
+                {
+                    <option value="@c.Id" selected="@(f.CategoryId == c.Id)">@c.Name</option>
+                }
+            </select>
+        </div>
+        <div class="col-6 col-md-4 col-lg-2">
+            <label class="form-label small fw-semibold text-muted" for="From">From</label>
+            <input id="From" name="From" type="date" value="@f.From?.ToString("yyyy-MM-dd")" class="form-control" />
+        </div>
+        <div class="col-6 col-md-4 col-lg-2">
+            <label class="form-label small fw-semibold text-muted" for="To">To</label>
+            <input id="To" name="To" type="date" value="@f.To?.ToString("yyyy-MM-dd")" class="form-control" />
+        </div>
+        <div class="col-6 col-lg-2">
+            <div class="form-check mb-2">
+                <input class="form-check-input" type="checkbox" id="AvailableOnly" name="AvailableOnly" value="true" checked="@f.AvailableOnly" />
+                <label class="form-check-label small fw-medium" for="AvailableOnly">Seats available</label>
+            </div>
+        </div>
+        <div class="col-12 d-flex flex-wrap align-items-center gap-2 pt-1">
+            <button class="btn btn-primary px-4 fw-medium" type="submit">
+                <i class="bi bi-funnel me-1"></i>Filter
+            </button>
+            <a class="btn btn-outline-secondary px-3" asp-action="Index">
+                <i class="bi bi-arrow-counterclockwise me-1"></i>Reset
+            </a>
+        </div>
+    </form>
+</div>
+
+@if (!Model.Result.Items.Any())
+{
+    <div class="surface-card p-5 text-center my-4">
+        <div class="display-6 text-muted mb-2"><i class="bi bi-calendar-x"></i></div>
+        <h2 class="h5 fw-bold mb-1">No events match your search</h2>
+        <p class="text-muted small mb-3">Try clearing your filters or adjusting the date range to see available campus activities.</p>
+        <a class="btn btn-outline-primary btn-sm px-3" asp-action="Index">Reset all filters</a>
+    </div>
+}
+else
+{
+    <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+        @foreach (var e in Model.Result.Items)
+        {
+            var availPct = e.Capacity > 0
+            ? Math.Max(0, Math.Min(100, (int)Math.Round((double)e.RemainingSeats / e.Capacity * 100)))
+            : 0;
+            var barWidth = e.RemainingSeats <= 0 ? 100 : Math.Max(10, availPct);
+            var barColor = e.RemainingSeats <= 0 ? "bg-danger" : (availPct <= 25 ? "bg-warning" : "bg-success");
+
+            <div class="col">
+                <div class="card h-100 event-card">
+                    <div class="card-body d-flex flex-column p-4">
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <span class="badge rounded-pill badge-soft-info fw-semibold px-3 py-1">
+                                <i class="bi bi-tag me-1"></i>@e.CategoryName
+                            </span>
+                            @if (e.RemainingSeats <= 0)
+                            {
+                                <span class="badge rounded-pill badge-soft-danger fw-semibold px-2.5 py-1">Full</span>
+                            }
+                            else
+                            {
+                                <span class="badge rounded-pill badge-soft-success fw-semibold px-2.5 py-1">Open</span>
+                            }
+                        </div>
+
+                        <h2 class="h5 fw-bold card-title mb-3">
+                            <a class="stretched-link text-decoration-none text-dark" asp-action="Details" asp-route-id="@e.Id">@e.Title</a>
+                        </h2>
+
+                        <div class="small text-muted d-flex flex-column gap-2 mb-4">
+                            <div class="d-flex align-items-center gap-2">
+                                <i class="bi bi-calendar3 text-primary"></i>
+                                <span>@e.StartDate.ToString("ddd, dd MMM yyyy · HH:mm")</span>
+                            </div>
+                            <div class="d-flex align-items-center gap-2">
+                                <i class="bi bi-geo-alt text-primary"></i>
+                                <span>@e.Venue</span>
+                            </div>
+                        </div>
+
+                        <div class="mt-auto pt-3 border-top">
+                            <div class="d-flex justify-content-between align-items-center small mb-1.5">
+                                <span class="text-muted">Availability</span>
+                                @if (e.RemainingSeats <= 0)
+                                {
+                                    <span class="fw-semibold text-danger">0 of @e.Capacity seats left</span>
+                                }
+                                else
+                                {
+                                    <span class="fw-semibold text-dark">@e.RemainingSeats of @e.Capacity seats left</span>
+                                }
+                            </div>
+                            <div class="progress seat-progress">
+                                <div class="progress-bar @barColor" role="progressbar" style="width: @barWidth%" aria-valuenow="@availPct" aria-valuemin="0" aria-valuemax="100"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        }
+    </div>
+
+    @if (Model.Result.TotalPages > 1)
+    {
+        <nav class="mt-4 d-flex justify-content-center" aria-label="Pages">
+            <ul class="pagination shadow-sm">
+                @for (var p = 1; p <= Model.Result.TotalPages; p++)
+                {
+                    <li class="page-item @(p == Model.Result.Page ? "active" : "")">
+                        <a class="page-link" asp-action="Index" asp-route-page="@p" asp-route-search="@f.Search" asp-route-categoryId="@f.CategoryId"
+                           asp-route-from="@f.From?.ToString("yyyy-MM-dd")" asp-route-to="@f.To?.ToString("yyyy-MM-dd")" asp-route-availableOnly="@f.AvailableOnly">@p</a>
+                    </li>
+                }
+            </ul>
+        </nav>
+    }
+}

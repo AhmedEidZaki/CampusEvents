@@ -1,0 +1,365 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\CampusEvents\\CampusEvents\\CampusEvents\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7C6DDEB8-55B2-43A2-9BA5-BE5CF2B12DDF}|CampusEvents.Web\\CampusEvents.Web.csproj|d:\\campusevents\\campusevents\\campusevents\\campusevents.web\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{7C6DDEB8-55B2-43A2-9BA5-BE5CF2B12DDF}|CampusEvents.Web\\CampusEvents.Web.csproj|solutionrelative:campusevents.web\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C6DDEB8-55B2-43A2-9BA5-BE5CF2B12DDF}|CampusEvents.Web\\CampusEvents.Web.csproj|d:\\campusevents\\campusevents\\campusevents\\campusevents.web\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7C6DDEB8-55B2-43A2-9BA5-BE5CF2B12DDF}|CampusEvents.Web\\CampusEvents.Web.csproj|solutionrelative:campusevents.web\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C6DDEB8-55B2-43A2-9BA5-BE5CF2B12DDF}|CampusEvents.Web\\CampusEvents.Web.csproj|d:\\campusevents\\campusevents\\campusevents\\campusevents.web\\views\\shared\\_statusbadge.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7C6DDEB8-55B2-43A2-9BA5-BE5CF2B12DDF}|CampusEvents.Web\\CampusEvents.Web.csproj|solutionrelative:campusevents.web\\views\\shared\\_statusbadge.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93303FA8-DDA6-4A84-ABA6-D79B055F2F7C}|CampusEvents.Tests\\CampusEvents.Tests.csproj|d:\\campusevents\\campusevents\\campusevents\\campusevents.tests\\campusevents.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{93303FA8-DDA6-4A84-ABA6-D79B055F2F7C}|CampusEvents.Tests\\CampusEvents.Tests.csproj|solutionrelative:campusevents.tests\\campusevents.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C6DDEB8-55B2-43A2-9BA5-BE5CF2B12DDF}|CampusEvents.Web\\CampusEvents.Web.csproj|d:\\campusevents\\campusevents\\campusevents\\campusevents.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C6DDEB8-55B2-43A2-9BA5-BE5CF2B12DDF}|CampusEvents.Web\\CampusEvents.Web.csproj|solutionrelative:campusevents.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C6DDEB8-55B2-43A2-9BA5-BE5CF2B12DDF}|CampusEvents.Web\\CampusEvents.Web.csproj|d:\\campusevents\\campusevents\\campusevents\\campusevents.web\\controllers\\registrationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C6DDEB8-55B2-43A2-9BA5-BE5CF2B12DDF}|CampusEvents.Web\\CampusEvents.Web.csproj|solutionrelative:campusevents.web\\controllers\\registrationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C6DDEB8-55B2-43A2-9BA5-BE5CF2B12DDF}|CampusEvents.Web\\CampusEvents.Web.csproj|d:\\campusevents\\campusevents\\campusevents\\campusevents.web\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C6DDEB8-55B2-43A2-9BA5-BE5CF2B12DDF}|CampusEvents.Web\\CampusEvents.Web.csproj|solutionrelative:campusevents.web\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C6DDEB8-55B2-43A2-9BA5-BE5CF2B12DDF}|CampusEvents.Web\\CampusEvents.Web.csproj|d:\\campusevents\\campusevents\\campusevents\\campusevents.web\\views\\organizer\\form.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7C6DDEB8-55B2-43A2-9BA5-BE5CF2B12DDF}|CampusEvents.Web\\CampusEvents.Web.csproj|solutionrelative:campusevents.web\\views\\organizer\\form.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C6DDEB8-55B2-43A2-9BA5-BE5CF2B12DDF}|CampusEvents.Web\\CampusEvents.Web.csproj|d:\\campusevents\\campusevents\\campusevents\\campusevents.web\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7C6DDEB8-55B2-43A2-9BA5-BE5CF2B12DDF}|CampusEvents.Web\\CampusEvents.Web.csproj|solutionrelative:campusevents.web\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C6DDEB8-55B2-43A2-9BA5-BE5CF2B12DDF}|CampusEvents.Web\\CampusEvents.Web.csproj|d:\\campusevents\\campusevents\\campusevents\\campusevents.web\\views\\admin\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7C6DDEB8-55B2-43A2-9BA5-BE5CF2B12DDF}|CampusEvents.Web\\CampusEvents.Web.csproj|solutionrelative:campusevents.web\\views\\admin\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C6DDEB8-55B2-43A2-9BA5-BE5CF2B12DDF}|CampusEvents.Web\\CampusEvents.Web.csproj|d:\\campusevents\\campusevents\\campusevents\\campusevents.web\\views\\admin\\users.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7C6DDEB8-55B2-43A2-9BA5-BE5CF2B12DDF}|CampusEvents.Web\\CampusEvents.Web.csproj|solutionrelative:campusevents.web\\views\\admin\\users.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C6DDEB8-55B2-43A2-9BA5-BE5CF2B12DDF}|CampusEvents.Web\\CampusEvents.Web.csproj|d:\\campusevents\\campusevents\\campusevents\\campusevents.web\\views\\events\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7C6DDEB8-55B2-43A2-9BA5-BE5CF2B12DDF}|CampusEvents.Web\\CampusEvents.Web.csproj|solutionrelative:campusevents.web\\views\\events\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C6DDEB8-55B2-43A2-9BA5-BE5CF2B12DDF}|CampusEvents.Web\\CampusEvents.Web.csproj|d:\\campusevents\\campusevents\\campusevents\\campusevents.web\\views\\organizer\\registrations.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7C6DDEB8-55B2-43A2-9BA5-BE5CF2B12DDF}|CampusEvents.Web\\CampusEvents.Web.csproj|solutionrelative:campusevents.web\\views\\organizer\\registrations.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C6DDEB8-55B2-43A2-9BA5-BE5CF2B12DDF}|CampusEvents.Web\\CampusEvents.Web.csproj|d:\\campusevents\\campusevents\\campusevents\\campusevents.web\\views\\organizer\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7C6DDEB8-55B2-43A2-9BA5-BE5CF2B12DDF}|CampusEvents.Web\\CampusEvents.Web.csproj|solutionrelative:campusevents.web\\views\\organizer\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C6DDEB8-55B2-43A2-9BA5-BE5CF2B12DDF}|CampusEvents.Web\\CampusEvents.Web.csproj|d:\\campusevents\\campusevents\\campusevents\\campusevents.web\\views\\registrations\\my.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7C6DDEB8-55B2-43A2-9BA5-BE5CF2B12DDF}|CampusEvents.Web\\CampusEvents.Web.csproj|solutionrelative:campusevents.web\\views\\registrations\\my.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C6DDEB8-55B2-43A2-9BA5-BE5CF2B12DDF}|CampusEvents.Web\\CampusEvents.Web.csproj|d:\\campusevents\\campusevents\\campusevents\\campusevents.web\\views\\account\\accessdenied.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7C6DDEB8-55B2-43A2-9BA5-BE5CF2B12DDF}|CampusEvents.Web\\CampusEvents.Web.csproj|solutionrelative:campusevents.web\\views\\account\\accessdenied.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C6DDEB8-55B2-43A2-9BA5-BE5CF2B12DDF}|CampusEvents.Web\\CampusEvents.Web.csproj|d:\\campusevents\\campusevents\\campusevents\\campusevents.web\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7C6DDEB8-55B2-43A2-9BA5-BE5CF2B12DDF}|CampusEvents.Web\\CampusEvents.Web.csproj|solutionrelative:campusevents.web\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C6DDEB8-55B2-43A2-9BA5-BE5CF2B12DDF}|CampusEvents.Web\\CampusEvents.Web.csproj|d:\\campusevents\\campusevents\\campusevents\\campusevents.web\\views\\events\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7C6DDEB8-55B2-43A2-9BA5-BE5CF2B12DDF}|CampusEvents.Web\\CampusEvents.Web.csproj|solutionrelative:campusevents.web\\views\\events\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C6DDEB8-55B2-43A2-9BA5-BE5CF2B12DDF}|CampusEvents.Web\\CampusEvents.Web.csproj|d:\\campusevents\\campusevents\\campusevents\\campusevents.web\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{7C6DDEB8-55B2-43A2-9BA5-BE5CF2B12DDF}|CampusEvents.Web\\CampusEvents.Web.csproj|solutionrelative:campusevents.web\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B179D3DC-0A0C-4EB4-A56A-F45411E74CDC}|CampusEvents.Data\\CampusEvents.Data.csproj|d:\\campusevents\\campusevents\\campusevents\\campusevents.data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B179D3DC-0A0C-4EB4-A56A-F45411E74CDC}|CampusEvents.Data\\CampusEvents.Data.csproj|solutionrelative:campusevents.data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B179D3DC-0A0C-4EB4-A56A-F45411E74CDC}|CampusEvents.Data\\CampusEvents.Data.csproj|d:\\campusevents\\campusevents\\campusevents\\campusevents.data\\dbseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B179D3DC-0A0C-4EB4-A56A-F45411E74CDC}|CampusEvents.Data\\CampusEvents.Data.csproj|solutionrelative:campusevents.data\\dbseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CampusEvents.Tests",
+              "DocumentMoniker": "D:\\CampusEvents\\CampusEvents\\CampusEvents\\CampusEvents.Tests\\CampusEvents.Tests.csproj",
+              "RelativeDocumentMoniker": "CampusEvents.Tests\\CampusEvents.Tests.csproj",
+              "ToolTip": "D:\\CampusEvents\\CampusEvents\\CampusEvents\\CampusEvents.Tests\\CampusEvents.Tests.csproj",
+              "RelativeToolTip": "CampusEvents.Tests\\CampusEvents.Tests.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-06T15:15:22.537Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Form.cshtml",
+              "DocumentMoniker": "D:\\CampusEvents\\CampusEvents\\CampusEvents\\CampusEvents.Web\\Views\\Organizer\\Form.cshtml",
+              "RelativeDocumentMoniker": "CampusEvents.Web\\Views\\Organizer\\Form.cshtml",
+              "ToolTip": "D:\\CampusEvents\\CampusEvents\\CampusEvents\\CampusEvents.Web\\Views\\Organizer\\Form.cshtml",
+              "RelativeToolTip": "CampusEvents.Web\\Views\\Organizer\\Form.cshtml",
+              "ViewState": "AgIAADkAAAAAAAAAAAAQwEsAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-05T18:33:39.62Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\CampusEvents\\CampusEvents\\CampusEvents\\CampusEvents.Web\\Program.cs",
+              "RelativeDocumentMoniker": "CampusEvents.Web\\Program.cs",
+              "ToolTip": "D:\\CampusEvents\\CampusEvents\\CampusEvents\\CampusEvents.Web\\Program.cs",
+              "RelativeToolTip": "CampusEvents.Web\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T18:06:25.641Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\CampusEvents\\CampusEvents\\CampusEvents\\CampusEvents.Web\\Views\\Events\\Index.cshtml",
+              "RelativeDocumentMoniker": "CampusEvents.Web\\Views\\Events\\Index.cshtml",
+              "ToolTip": "D:\\CampusEvents\\CampusEvents\\CampusEvents\\CampusEvents.Web\\Views\\Events\\Index.cshtml",
+              "RelativeToolTip": "CampusEvents.Web\\Views\\Events\\Index.cshtml",
+              "ViewState": "AgIAAH4AAAAAAAAAAAAQwIYAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-05T18:26:22.286Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "D:\\CampusEvents\\CampusEvents\\CampusEvents\\CampusEvents.Web\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "CampusEvents.Web\\Views\\Account\\Login.cshtml",
+              "ToolTip": "D:\\CampusEvents\\CampusEvents\\CampusEvents\\CampusEvents.Web\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "CampusEvents.Web\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAQwDAAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-05T18:28:52.31Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\CampusEvents\\CampusEvents\\CampusEvents\\CampusEvents.Web\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "CampusEvents.Web\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\CampusEvents\\CampusEvents\\CampusEvents\\CampusEvents.Web\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "CampusEvents.Web\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAKkAAAAAAAAAAAAgwLMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-05T18:23:04.971Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "site.css",
+              "DocumentMoniker": "D:\\CampusEvents\\CampusEvents\\CampusEvents\\CampusEvents.Web\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "CampusEvents.Web\\wwwroot\\css\\site.css",
+              "ToolTip": "D:\\CampusEvents\\CampusEvents\\CampusEvents\\CampusEvents.Web\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "CampusEvents.Web\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAIgBAAAAAAAAAAAUwJUBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-12-05T18:21:41.572Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_StatusBadge.cshtml",
+              "DocumentMoniker": "D:\\CampusEvents\\CampusEvents\\CampusEvents\\CampusEvents.Web\\Views\\Shared\\_StatusBadge.cshtml",
+              "RelativeDocumentMoniker": "CampusEvents.Web\\Views\\Shared\\_StatusBadge.cshtml",
+              "ToolTip": "D:\\CampusEvents\\CampusEvents\\CampusEvents\\CampusEvents.Web\\Views\\Shared\\_StatusBadge.cshtml",
+              "RelativeToolTip": "CampusEvents.Web\\Views\\Shared\\_StatusBadge.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-05T18:24:49.036Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "D:\\CampusEvents\\CampusEvents\\CampusEvents\\CampusEvents.Web\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "CampusEvents.Web\\Controllers\\AccountController.cs",
+              "ToolTip": "D:\\CampusEvents\\CampusEvents\\CampusEvents\\CampusEvents.Web\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "CampusEvents.Web\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAAAEoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T15:02:34.75Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RegistrationsController.cs",
+              "DocumentMoniker": "D:\\CampusEvents\\CampusEvents\\CampusEvents\\CampusEvents.Web\\Controllers\\RegistrationsController.cs",
+              "RelativeDocumentMoniker": "CampusEvents.Web\\Controllers\\RegistrationsController.cs",
+              "ToolTip": "D:\\CampusEvents\\CampusEvents\\CampusEvents\\CampusEvents.Web\\Controllers\\RegistrationsController.cs",
+              "RelativeToolTip": "CampusEvents.Web\\Controllers\\RegistrationsController.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAA+wCIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T15:03:42.238Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "My.cshtml",
+              "DocumentMoniker": "D:\\CampusEvents\\CampusEvents\\CampusEvents\\CampusEvents.Web\\Views\\Registrations\\My.cshtml",
+              "RelativeDocumentMoniker": "CampusEvents.Web\\Views\\Registrations\\My.cshtml",
+              "ToolTip": "D:\\CampusEvents\\CampusEvents\\CampusEvents\\CampusEvents.Web\\Views\\Registrations\\My.cshtml",
+              "RelativeToolTip": "CampusEvents.Web\\Views\\Registrations\\My.cshtml",
+              "ViewState": "AgIAADIAAAAAAAAAAAAQwEQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-05T18:30:23.764Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Users.cshtml",
+              "DocumentMoniker": "D:\\CampusEvents\\CampusEvents\\CampusEvents\\CampusEvents.Web\\Views\\Admin\\Users.cshtml",
+              "RelativeDocumentMoniker": "CampusEvents.Web\\Views\\Admin\\Users.cshtml",
+              "ToolTip": "D:\\CampusEvents\\CampusEvents\\CampusEvents\\CampusEvents.Web\\Views\\Admin\\Users.cshtml",
+              "RelativeToolTip": "CampusEvents.Web\\Views\\Admin\\Users.cshtml",
+              "ViewState": "AgIAACYAAAAAAAAAAAAQwDgAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-05T18:38:56.582Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Dashboard.cshtml",
+              "DocumentMoniker": "D:\\CampusEvents\\CampusEvents\\CampusEvents\\CampusEvents.Web\\Views\\Admin\\Dashboard.cshtml",
+              "RelativeDocumentMoniker": "CampusEvents.Web\\Views\\Admin\\Dashboard.cshtml",
+              "ToolTip": "D:\\CampusEvents\\CampusEvents\\CampusEvents\\CampusEvents.Web\\Views\\Admin\\Dashboard.cshtml",
+              "RelativeToolTip": "CampusEvents.Web\\Views\\Admin\\Dashboard.cshtml",
+              "ViewState": "AgIAADoAAAAAAAAAAAAQwEMAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-05T18:38:03.112Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\CampusEvents\\CampusEvents\\CampusEvents\\CampusEvents.Web\\Views\\Organizer\\Index.cshtml",
+              "RelativeDocumentMoniker": "CampusEvents.Web\\Views\\Organizer\\Index.cshtml",
+              "ToolTip": "D:\\CampusEvents\\CampusEvents\\CampusEvents\\CampusEvents.Web\\Views\\Organizer\\Index.cshtml",
+              "RelativeToolTip": "CampusEvents.Web\\Views\\Organizer\\Index.cshtml",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAQwE8AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-05T18:33:01.345Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Registrations.cshtml",
+              "DocumentMoniker": "D:\\CampusEvents\\CampusEvents\\CampusEvents\\CampusEvents.Web\\Views\\Organizer\\Registrations.cshtml",
+              "RelativeDocumentMoniker": "CampusEvents.Web\\Views\\Organizer\\Registrations.cshtml",
+              "ToolTip": "D:\\CampusEvents\\CampusEvents\\CampusEvents\\CampusEvents.Web\\Views\\Organizer\\Registrations.cshtml",
+              "RelativeToolTip": "CampusEvents.Web\\Views\\Organizer\\Registrations.cshtml",
+              "ViewState": "AgIAACoAAAAAAAAAAAAQwD4AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-05T18:34:05.229Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AccessDenied.cshtml",
+              "DocumentMoniker": "D:\\CampusEvents\\CampusEvents\\CampusEvents\\CampusEvents.Web\\Views\\Account\\AccessDenied.cshtml",
+              "RelativeDocumentMoniker": "CampusEvents.Web\\Views\\Account\\AccessDenied.cshtml",
+              "ToolTip": "D:\\CampusEvents\\CampusEvents\\CampusEvents\\CampusEvents.Web\\Views\\Account\\AccessDenied.cshtml",
+              "RelativeToolTip": "CampusEvents.Web\\Views\\Account\\AccessDenied.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-05T18:29:43.012Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "D:\\CampusEvents\\CampusEvents\\CampusEvents\\CampusEvents.Web\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "CampusEvents.Web\\Views\\Account\\Register.cshtml",
+              "ToolTip": "D:\\CampusEvents\\CampusEvents\\CampusEvents\\CampusEvents.Web\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "CampusEvents.Web\\Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAACsAAAAAAAAAAAAQwD0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-05T18:29:20.604Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\CampusEvents\\CampusEvents\\CampusEvents\\CampusEvents.Web\\Views\\Events\\Details.cshtml",
+              "RelativeDocumentMoniker": "CampusEvents.Web\\Views\\Events\\Details.cshtml",
+              "ToolTip": "D:\\CampusEvents\\CampusEvents\\CampusEvents\\CampusEvents.Web\\Views\\Events\\Details.cshtml",
+              "RelativeToolTip": "CampusEvents.Web\\Views\\Events\\Details.cshtml",
+              "ViewState": "AgIAAHgAAAAAAAAAAAAQwIUAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-05T18:25:44.78Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "DbSeeder.cs",
+              "DocumentMoniker": "D:\\CampusEvents\\CampusEvents\\CampusEvents\\CampusEvents.Data\\DbSeeder.cs",
+              "RelativeDocumentMoniker": "CampusEvents.Data\\DbSeeder.cs",
+              "ToolTip": "D:\\CampusEvents\\CampusEvents\\CampusEvents\\CampusEvents.Data\\DbSeeder.cs",
+              "RelativeToolTip": "CampusEvents.Data\\DbSeeder.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAAwEoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T17:20:35.155Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\CampusEvents\\CampusEvents\\CampusEvents\\CampusEvents.Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "CampusEvents.Data\\AppDbContext.cs",
+              "ToolTip": "D:\\CampusEvents\\CampusEvents\\CampusEvents\\CampusEvents.Data\\AppDbContext.cs",
+              "RelativeToolTip": "CampusEvents.Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAkAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T17:19:57.27Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\CampusEvents\\CampusEvents\\CampusEvents\\CampusEvents.Web\\appsettings.json",
+              "RelativeDocumentMoniker": "CampusEvents.Web\\appsettings.json",
+              "ToolTip": "D:\\CampusEvents\\CampusEvents\\CampusEvents\\CampusEvents.Web\\appsettings.json",
+              "RelativeToolTip": "CampusEvents.Web\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-05T17:18:50.638Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

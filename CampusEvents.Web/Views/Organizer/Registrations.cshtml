@@ -1,0 +1,67 @@
+@model List<EventRegistrationItem>
+@{
+    ViewData["Title"] = "Registrations";
+    var activeCount = Model.Count(r => r.Status == RegistrationStatus.Registered);
+}
+
+<div class="mb-3">
+    <a class="btn btn-link text-decoration-none ps-0 fw-medium" asp-action="Index">
+        <i class="bi bi-arrow-left me-1"></i>Back to my events
+    </a>
+</div>
+
+<div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-4">
+    <div>
+        <h1 class="h3 fw-bold mb-1">Registrations</h1>
+        <p class="text-muted small mb-0">
+            <span class="fw-semibold text-dark">@ViewBag.EventTitle</span>
+            <span class="mx-1">&middot;</span>
+            <span class="badge rounded-pill badge-soft-success fw-semibold">@activeCount active</span>
+        </p>
+    </div>
+</div>
+
+@if (!Model.Any())
+{
+    <div class="surface-card p-5 text-center">
+        <div class="display-6 text-muted mb-2"><i class="bi bi-people"></i></div>
+        <h2 class="h5 fw-bold mb-1">No registrations yet</h2>
+        <p class="text-muted small mb-0">Student registrations for this event will appear here once submitted.</p>
+    </div>
+}
+else
+{
+    <div class="surface-card overflow-hidden">
+        <div class="table-responsive">
+            <table class="table table-hover align-middle mb-0">
+                <thead class="table-light small text-muted text-uppercase">
+                    <tr>
+                        <th class="ps-4">Student</th>
+                        <th>Email</th>
+                        <th>Status</th>
+                        <th>Registered</th>
+                        <th class="pe-4">Cancelled</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var r in Model)
+                    {
+                        var regBadgeClass = r.Status == RegistrationStatus.Registered
+                        ? "badge-soft-success"
+                        : "badge-soft-neutral";
+
+                        <tr>
+                            <td class="ps-4 fw-semibold">@r.StudentName</td>
+                            <td class="small text-muted">@r.Email</td>
+                            <td>
+                                <span class="badge rounded-pill fw-semibold px-2.5 py-1 @regBadgeClass">@r.Status</span>
+                            </td>
+                            <td class="small text-muted">@r.RegisteredAt.ToString("dd MMM yyyy · HH:mm")</td>
+                            <td class="small text-muted pe-4">@r.CancelledAt?.ToString("dd MMM yyyy · HH:mm")</td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+}

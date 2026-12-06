@@ -1,0 +1,13 @@
+@model EventStatus
+@{
+    var (cls, icon) = Model switch
+    {
+        EventStatus.Published => ("badge-soft-success", "bi-check-circle-fill"),
+        EventStatus.Pending => ("badge-soft-warning", "bi-hourglass-split"),
+        EventStatus.Cancelled => ("badge-soft-danger", "bi-x-circle-fill"),
+        _ => ("badge-soft-neutral", "bi-dot")
+    };
+}
+<span class="badge rounded-pill fw-semibold px-2.5 py-1 @cls">
+    <i class="bi @icon me-1"></i>@Model
+</span>

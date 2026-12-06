@@ -1,0 +1,68 @@
+@model RegisterViewModel
+@{
+    ViewData["Title"] = "Register";
+}
+
+<div class="row justify-content-center py-2">
+    <div class="col-md-6 col-lg-5">
+        <div class="surface-card p-4 p-md-5">
+            <div class="text-center mb-4">
+                <div class="d-inline-flex align-items-center justify-content-center rounded-circle badge-soft-info p-3 mb-2">
+                    <i class="bi bi-person-plus-fill fs-4"></i>
+                </div>
+                <h1 class="h3 fw-bold mb-1">Create a student account</h1>
+                <p class="text-muted small mb-0">Register to browse events and manage your registrations</p>
+            </div>
+
+            <form asp-action="Register" method="post" novalidate>
+                <div asp-validation-summary="ModelOnly" class="alert alert-danger small"></div>
+
+                <div class="mb-3">
+                    <label asp-for="FullName" class="form-label fw-medium small"></label>
+                    <div class="input-group">
+                        <span class="input-group-text bg-white text-muted"><i class="bi bi-person"></i></span>
+                        <input asp-for="FullName" class="form-control" placeholder="Your full name" />
+                    </div>
+                    <span asp-validation-for="FullName" class="text-danger small"></span>
+                </div>
+
+                <div class="mb-3">
+                    <label asp-for="Email" class="form-label fw-medium small"></label>
+                    <div class="input-group">
+                        <span class="input-group-text bg-white text-muted"><i class="bi bi-envelope"></i></span>
+                        <input asp-for="Email" class="form-control" autocomplete="username" placeholder="student@campus.test" />
+                    </div>
+                    <span asp-validation-for="Email" class="text-danger small"></span>
+                </div>
+
+                <div class="mb-3">
+                    <label asp-for="Password" class="form-label fw-medium small"></label>
+                    <div class="input-group">
+                        <span class="input-group-text bg-white text-muted"><i class="bi bi-lock"></i></span>
+                        <input asp-for="Password" class="form-control" autocomplete="new-password" placeholder="Create a strong password" />
+                    </div>
+                    <span asp-validation-for="Password" class="text-danger small"></span>
+                </div>
+
+                <div class="mb-4">
+                    <label asp-for="ConfirmPassword" class="form-label fw-medium small"></label>
+                    <div class="input-group">
+                        <span class="input-group-text bg-white text-muted"><i class="bi bi-shield-check"></i></span>
+                        <input asp-for="ConfirmPassword" class="form-control" autocomplete="new-password" placeholder="Repeat your password" />
+                    </div>
+                    <span asp-validation-for="ConfirmPassword" class="text-danger small"></span>
+                </div>
+
+                <button class="btn btn-primary w-100 py-2 fw-semibold" type="submit">
+                    <i class="bi bi-person-check me-1"></i>Register
+                </button>
+            </form>
+
+            <hr class="my-4" />
+
+            <p class="text-center small mb-0">
+                Already have an account? <a class="fw-semibold text-decoration-none" asp-action="Login">Login here</a>
+            </p>
+        </div>
+    </div>
+</div>

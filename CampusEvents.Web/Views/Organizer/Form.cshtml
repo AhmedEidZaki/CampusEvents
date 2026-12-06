@@ -1,0 +1,82 @@
+@model EventInput
+@{
+    var editing = ViewBag.EventId != null;
+    ViewData["Title"] = editing ? "Edit event" : "New event";
+}
+
+<div class="row justify-content-center">
+    <div class="col-lg-9 col-xl-8">
+        <div class="mb-3">
+            <a class="btn btn-link text-decoration-none ps-0 fw-medium" asp-action="Index">
+                <i class="bi bi-arrow-left me-1"></i>Back to my events
+            </a>
+        </div>
+
+        <div class="surface-card p-4 p-md-5">
+            <div class="mb-4">
+                <h1 class="h3 fw-bold mb-1">@ViewData["Title"]</h1>
+                <p class="text-muted small mb-0">Fill in the required event details, schedule, and capacity</p>
+            </div>
+
+            <form method="post" novalidate>
+                <div asp-validation-summary="ModelOnly" class="alert alert-danger small"></div>
+
+                <div class="mb-3">
+                    <label asp-for="Title" class="form-label fw-medium small"></label>
+                    <input asp-for="Title" class="form-control" placeholder="e.g., ASP.NET Core MVC Workshop" />
+                    <span asp-validation-for="Title" class="text-danger small"></span>
+                </div>
+
+                <div class="mb-3">
+                    <label asp-for="Description" class="form-label fw-medium small"></label>
+                    <textarea asp-for="Description" rows="5" class="form-control" placeholder="Describe the event agenda, prerequisites, and highlights..."></textarea>
+                    <span asp-validation-for="Description" class="text-danger small"></span>
+                </div>
+
+                <div class="row g-3 mb-4">
+                    <div class="col-md-6">
+                        <label asp-for="Venue" class="form-label fw-medium small"></label>
+                        <div class="input-group">
+                            <span class="input-group-text bg-white text-muted"><i class="bi bi-geo-alt"></i></span>
+                            <input asp-for="Venue" class="form-control" placeholder="e.g., Main Hall / Lab 3" />
+                        </div>
+                        <span asp-validation-for="Venue" class="text-danger small"></span>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label asp-for="CategoryId" class="form-label fw-medium small"></label>
+                        <select asp-for="CategoryId" asp-items="(SelectList)ViewBag.Categories" class="form-select">
+                            <option value="">-- choose category --</option>
+                        </select>
+                        <span asp-validation-for="CategoryId" class="text-danger small"></span>
+                    </div>
+
+                    <div class="col-md-4">
+                        <label asp-for="StartDate" class="form-label fw-medium small"></label>
+                        <input asp-for="StartDate" type="datetime-local" class="form-control" />
+                        <span asp-validation-for="StartDate" class="text-danger small"></span>
+                    </div>
+
+                    <div class="col-md-4">
+                        <label asp-for="EndDate" class="form-label fw-medium small"></label>
+                        <input asp-for="EndDate" type="datetime-local" class="form-control" />
+                        <span asp-validation-for="EndDate" class="text-danger small"></span>
+                    </div>
+
+                    <div class="col-md-4">
+                        <label asp-for="Capacity" class="form-label fw-medium small"></label>
+                        <input asp-for="Capacity" type="number" min="1" class="form-control" />
+                        <span asp-validation-for="Capacity" class="text-danger small"></span>
+                    </div>
+                </div>
+
+                <div class="d-flex flex-wrap gap-2 pt-2 border-top">
+                    <button class="btn btn-primary px-4 fw-semibold" type="submit">
+                        <i class="bi bi-check-lg me-1"></i>Save
+                    </button>
+                    <a class="btn btn-outline-secondary px-3" asp-action="Index">Back</a>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
