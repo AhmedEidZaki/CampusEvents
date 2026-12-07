@@ -3,12 +3,28 @@
   "WorkspaceRootPath": "E:\\Coding\\.NET\\CampusEvents\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{7C6DDEB8-55B2-43A2-9BA5-BE5CF2B12DDF}|CampusEvents.Web\\CampusEvents.Web.csproj|e:\\coding\\.net\\campusevents\\campusevents.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7C6DDEB8-55B2-43A2-9BA5-BE5CF2B12DDF}|CampusEvents.Web\\CampusEvents.Web.csproj|solutionrelative:campusevents.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{7C6DDEB8-55B2-43A2-9BA5-BE5CF2B12DDF}|CampusEvents.Web\\CampusEvents.Web.csproj|e:\\coding\\.net\\campusevents\\campusevents.web\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C6DDEB8-55B2-43A2-9BA5-BE5CF2B12DDF}|CampusEvents.Web\\CampusEvents.Web.csproj|solutionrelative:campusevents.web\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B179D3DC-0A0C-4EB4-A56A-F45411E74CDC}|CampusEvents.Data\\CampusEvents.Data.csproj|e:\\coding\\.net\\campusevents\\campusevents.data\\dbseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B179D3DC-0A0C-4EB4-A56A-F45411E74CDC}|CampusEvents.Data\\CampusEvents.Data.csproj|solutionrelative:campusevents.data\\dbseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{7C6DDEB8-55B2-43A2-9BA5-BE5CF2B12DDF}|CampusEvents.Web\\CampusEvents.Web.csproj|e:\\coding\\.net\\campusevents\\campusevents.web\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C6DDEB8-55B2-43A2-9BA5-BE5CF2B12DDF}|CampusEvents.Web\\CampusEvents.Web.csproj|solutionrelative:campusevents.web\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C6DDEB8-55B2-43A2-9BA5-BE5CF2B12DDF}|CampusEvents.Web\\CampusEvents.Web.csproj|e:\\coding\\.net\\campusevents\\campusevents.web\\controllers\\eventscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C6DDEB8-55B2-43A2-9BA5-BE5CF2B12DDF}|CampusEvents.Web\\CampusEvents.Web.csproj|solutionrelative:campusevents.web\\controllers\\eventscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C6DDEB8-55B2-43A2-9BA5-BE5CF2B12DDF}|CampusEvents.Web\\CampusEvents.Web.csproj|e:\\coding\\.net\\campusevents\\campusevents.web\\controllers\\organizercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C6DDEB8-55B2-43A2-9BA5-BE5CF2B12DDF}|CampusEvents.Web\\CampusEvents.Web.csproj|solutionrelative:campusevents.web\\controllers\\organizercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C6DDEB8-55B2-43A2-9BA5-BE5CF2B12DDF}|CampusEvents.Web\\CampusEvents.Web.csproj|e:\\coding\\.net\\campusevents\\campusevents.web\\controllers\\registrationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C6DDEB8-55B2-43A2-9BA5-BE5CF2B12DDF}|CampusEvents.Web\\CampusEvents.Web.csproj|solutionrelative:campusevents.web\\controllers\\registrationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C6DDEB8-55B2-43A2-9BA5-BE5CF2B12DDF}|CampusEvents.Web\\CampusEvents.Web.csproj|e:\\coding\\.net\\campusevents\\campusevents.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C6DDEB8-55B2-43A2-9BA5-BE5CF2B12DDF}|CampusEvents.Web\\CampusEvents.Web.csproj|solutionrelative:campusevents.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,37 +34,92 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 3,
           "Children": [
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Program.cs",
-              "DocumentMoniker": "E:\\Coding\\.NET\\CampusEvents\\CampusEvents.Web\\Program.cs",
-              "RelativeDocumentMoniker": "CampusEvents.Web\\Program.cs",
-              "ToolTip": "E:\\Coding\\.NET\\CampusEvents\\CampusEvents.Web\\Program.cs",
-              "RelativeToolTip": "CampusEvents.Web\\Program.cs",
-              "ViewState": "AgIAACQAAAAAAAAAAAAAAD8AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-06T20:43:40.017Z",
-              "EditorCaption": ""
-            },
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
             },
             {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "E:\\Coding\\.NET\\CampusEvents\\CampusEvents.Web\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "CampusEvents.Web\\Controllers\\AccountController.cs",
+              "ToolTip": "E:\\Coding\\.NET\\CampusEvents\\CampusEvents.Web\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "CampusEvents.Web\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAowCwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T11:30:41.544Z",
+              "EditorCaption": ""
+            },
+            {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "DbSeeder.cs",
-              "DocumentMoniker": "E:\\Coding\\.NET\\CampusEvents\\CampusEvents.Data\\DbSeeder.cs",
-              "RelativeDocumentMoniker": "CampusEvents.Data\\DbSeeder.cs",
-              "ToolTip": "E:\\Coding\\.NET\\CampusEvents\\CampusEvents.Data\\DbSeeder.cs",
-              "RelativeToolTip": "CampusEvents.Data\\DbSeeder.cs",
-              "ViewState": "AgIAACUAAAAAAAAAAAAuwC8AAAByAAAAAAAAAA==",
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "E:\\Coding\\.NET\\CampusEvents\\CampusEvents.Web\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "CampusEvents.Web\\Controllers\\AdminController.cs",
+              "ToolTip": "E:\\Coding\\.NET\\CampusEvents\\CampusEvents.Web\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "CampusEvents.Web\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-06T20:30:17.814Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-07T11:30:40.907Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EventsController.cs",
+              "DocumentMoniker": "E:\\Coding\\.NET\\CampusEvents\\CampusEvents.Web\\Controllers\\EventsController.cs",
+              "RelativeDocumentMoniker": "CampusEvents.Web\\Controllers\\EventsController.cs",
+              "ToolTip": "E:\\Coding\\.NET\\CampusEvents\\CampusEvents.Web\\Controllers\\EventsController.cs",
+              "RelativeToolTip": "CampusEvents.Web\\Controllers\\EventsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T11:30:40.186Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "OrganizerController.cs",
+              "DocumentMoniker": "E:\\Coding\\.NET\\CampusEvents\\CampusEvents.Web\\Controllers\\OrganizerController.cs",
+              "RelativeDocumentMoniker": "CampusEvents.Web\\Controllers\\OrganizerController.cs",
+              "ToolTip": "E:\\Coding\\.NET\\CampusEvents\\CampusEvents.Web\\Controllers\\OrganizerController.cs",
+              "RelativeToolTip": "CampusEvents.Web\\Controllers\\OrganizerController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T11:30:39.024Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RegistrationsController.cs",
+              "DocumentMoniker": "E:\\Coding\\.NET\\CampusEvents\\CampusEvents.Web\\Controllers\\RegistrationsController.cs",
+              "RelativeDocumentMoniker": "CampusEvents.Web\\Controllers\\RegistrationsController.cs",
+              "ToolTip": "E:\\Coding\\.NET\\CampusEvents\\CampusEvents.Web\\Controllers\\RegistrationsController.cs",
+              "RelativeToolTip": "CampusEvents.Web\\Controllers\\RegistrationsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T11:03:05.466Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\Coding\\.NET\\CampusEvents\\CampusEvents.Web\\Program.cs",
+              "RelativeDocumentMoniker": "CampusEvents.Web\\Program.cs",
+              "ToolTip": "E:\\Coding\\.NET\\CampusEvents\\CampusEvents.Web\\Program.cs",
+              "RelativeToolTip": "CampusEvents.Web\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T20:43:40.017Z"
             }
           ]
         }
